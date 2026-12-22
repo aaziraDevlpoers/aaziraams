@@ -1,0 +1,57 @@
+@reference "../../index.css";
+
+.profile-page-card {
+  @apply max-w-lg rounded-xl border border-slate-200 bg-white p-6 shadow-sm;
+}
+
+.profile-page-header {
+  @apply flex items-center gap-4;
+}
+
+.profile-page-avatar {
+  @apply flex h-16 w-16 flex-none items-center justify-center rounded-full bg-primary-600 text-xl font-semibold text-white;
+}
+
+.profile-page-name {
+  @apply text-lg font-semibold text-slate-900;
+}
+
+.profile-page-login-id {
+  @apply text-sm text-slate-500;
+}
+
+.profile-page-role-badge {
+  @apply mt-1 inline-block rounded-full bg-primary-50 px-2 py-0.5 text-xs font-medium text-primary-700;
+}
+
+.profile-page-name-form {
+  @apply mt-6 border-t border-slate-200 pt-6;
+}
+
+.profile-page-name-label {
+  @apply mb-1.5 text-sm font-medium text-slate-500;
+}
+
+.profile-page-name-display-row {
+  @apply flex items-center gap-2;
+}
+
+.profile-page-name-display {
+  @apply text-lg font-bold text-slate-900;
+}
+
+.profile-page-name-edit-btn {
+  @apply rounded-md p-1.5 text-slate-500 transition-colors hover:bg-primary-50 hover:text-primary-600;
+}
+
+.profile-page-name-edit-row {
+  @apply flex flex-wrap items-center gap-2;
+}
+
+.profile-page-actions {
+  @apply mt-6 border-t border-slate-200 pt-6;
+}
+
+.profile-page-name-input {
+  @apply w-auto min-w-48 flex-1;
+}

@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-DE3RlOCf.js";var t=e();function n({title:e,children:n}){return(0,t.jsxs)(`div`,{className:`form-section`,children:[(0,t.jsx)(`h3`,{className:`form-section-title`,children:e}),(0,t.jsx)(`div`,{className:`form-section-grid`,children:n})]})}export{n as t};

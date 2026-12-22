@@ -1,0 +1,238 @@
+
+@reference "../../index.css";
+
+/* ========================================
+   MAIN CONTAINER
+======================================== */
+
+.labour-categories-container {
+  @apply mx-auto w-full min-w-0;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+/* ========================================
+   HEADER ACTIONS
+======================================== */
+
+.labour-categories-header-actions {
+  @apply flex items-center gap-2;
+  flex-wrap: wrap;
+}
+
+.labour-categories-header-actions button {
+  white-space: nowrap;
+}
+
+/* ========================================
+   ACTIONS CELL
+======================================== */
+
+.labour-categories-actions-cell {
+  @apply flex items-center justify-center gap-2;
+  flex-wrap: nowrap;
+  min-width: max-content;
+}
+
+/* ========================================
+   ACTION BUTTON
+======================================== */
+
+.labour-categories-action-btn {
+  @apply flex items-center justify-center rounded-md border border-slate-200 bg-white p-1.5 text-slate-500;
+  min-width: 34px;
+  min-height: 34px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.labour-categories-action-btn:hover {
+  @apply border-primary-300 bg-primary-50 text-primary-600;
+  transform: translateY(-1px);
+}
+
+.labour-categories-action-btn:active {
+  transform: scale(0.95);
+}
+
+.labour-categories-action-btn:focus-visible {
+  @apply outline-none ring-2 ring-primary-400 ring-offset-2;
+}
+
+/* ========================================
+   DANGER ACTION BUTTON
+======================================== */
+
+.labour-categories-action-btn-danger {
+  @apply flex items-center justify-center rounded-md border border-slate-200 bg-white p-1.5 text-slate-500;
+  min-width: 34px;
+  min-height: 34px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.labour-categories-action-btn-danger:hover {
+  @apply border-red-300 bg-red-50 text-red-600;
+  transform: translateY(-1px);
+}
+
+.labour-categories-action-btn-danger:active {
+  transform: scale(0.95);
+}
+
+.labour-categories-action-btn-danger:focus-visible {
+  @apply outline-none ring-2 ring-red-400 ring-offset-2;
+}
+
+/* ========================================
+   TABLE RESPONSIVENESS
+======================================== */
+
+.labour-categories-container table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.labour-categories-container {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ========================================
+   LARGE DESKTOP (1440px+)
+======================================== */
+
+@media (min-width: 1440px) {
+  .labour-categories-container {
+    padding: 28px 32px;
+    max-width: 1800px;
+  }
+
+  .labour-categories-actions-cell {
+    gap: 10px;
+  }
+}
+
+/* ========================================
+   LAPTOP (1024px - 1439px)
+======================================== */
+
+@media (max-width: 1439px) {
+  .labour-categories-container {
+    padding: 22px;
+  }
+}
+
+/* ========================================
+   TABLET (768px - 1023px)
+======================================== */
+
+@media (max-width: 1023px) {
+  .labour-categories-container {
+    padding: 18px;
+  }
+
+  .labour-categories-header-actions {
+    gap: 8px;
+  }
+
+  .labour-categories-actions-cell {
+    gap: 6px;
+  }
+}
+
+/* ========================================
+   MOBILE (481px - 767px)
+======================================== */
+
+@media (max-width: 767px) {
+  .labour-categories-container {
+    padding: 14px;
+  }
+
+  .labour-categories-header-actions {
+    width: 100%;
+    gap: 8px;
+  }
+
+  .labour-categories-header-actions button {
+    flex: 1 1 auto;
+  }
+
+  .labour-categories-actions-cell {
+    gap: 6px;
+  }
+
+  .labour-categories-action-btn,
+  .labour-categories-action-btn-danger {
+    min-width: 32px;
+    min-height: 32px;
+    padding: 6px;
+  }
+
+  .labour-categories-container table {
+    min-width: 650px;
+  }
+}
+
+/* ========================================
+   SMALL MOBILE (320px - 480px)
+======================================== */
+
+@media (max-width: 480px) {
+  .labour-categories-container {
+    padding: 10px;
+  }
+
+  .labour-categories-header-actions {
+    gap: 6px;
+  }
+
+  .labour-categories-header-actions button {
+    font-size: 12px;
+  }
+
+  .labour-categories-actions-cell {
+    gap: 4px;
+  }
+
+  .labour-categories-action-btn,
+  .labour-categories-action-btn-danger {
+    min-width: 30px;
+    min-height: 30px;
+    padding: 5px;
+  }
+
+  .labour-categories-container table {
+    min-width: 600px;
+  }
+}
+
+/* ========================================
+   EXTRA SMALL DEVICES (Below 360px)
+======================================== */
+
+@media (max-width: 359px) {
+  .labour-categories-container {
+    padding: 8px;
+  }
+
+  .labour-categories-header-actions {
+    gap: 5px;
+  }
+
+  .labour-categories-actions-cell {
+    gap: 3px;
+  }
+}
+
+/* ========================================
+   REDUCED MOTION ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .labour-categories-action-btn,
+  .labour-categories-action-btn-danger {
+    transition: none;
+  }
+}

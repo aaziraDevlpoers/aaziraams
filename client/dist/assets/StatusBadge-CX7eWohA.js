@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-DE3RlOCf.js";import{I as t}from"./index-DCR1MsWU.js";var n=e();function r({status:e}){return(0,n.jsx)(`span`,{className:`status-badge ${t(e)}`,children:e.replace(`_`,` `)})}export{r as t};

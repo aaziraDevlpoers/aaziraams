@@ -1,0 +1,10 @@
+@reference "../../index.css";
+
+.worker-view-message {
+  @apply text-slate-500;
+}
+
+.worker-view-actions {
+  @apply flex flex-wrap justify-center gap-2 sm:justify-end;
+}
+

@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-50: #f7f3f6;
+  --color-primary-100: #efe7ec;
+  --color-primary-200: #dbcad5;
+  --color-primary-300: #c1a3b7;
+  --color-primary-400: #a17391;
+  --color-primary-500: #7d3e67;
+  --color-primary-600: #5d0e41;
+  --color-primary-700: #4f0c37;
+  --color-primary-800: #410a2e;
+  --color-primary-900: #330824;
+  --color-primary-950: #25061a;
+  --color-primary: var(--color-primary-600);
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+html {
+  color-scheme: light;
+}
+
+::selection {
+  background-color: rgb(93 14 65 / 0.25);
+}
+
+/* Zero page margin removes the room Chrome reserves for its default print
+   header/footer (title, date, URL, page number) — the printed elements
+   already carry their own internal padding, so content doesn't run to the
+   paper edge. */
+@page {
+  margin: 0;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  .print-blocked {
+    display: none !important;
+  }
+
+  /* Scrollable table containers must render in full on print, not just
+     whatever portion happened to be scrolled into view on screen. DataTable's
+     own wrapper applies overflow-auto through @apply (so the compiled class
+     is data-table-container, not overflow-auto) — the rules below never
+     matched it, so its scrollbar and scrolled-away rows printed as-is. */
+  .overflow-auto,
+  .overflow-x-auto,
+  .overflow-y-auto,
+  .data-table-container {
+    overflow: visible !important;
+    max-height: none !important;
+  }
+
+  /* AppShell's root wrapper is pinned to the viewport height (h-screen) so
+     its <main> can scroll on screen — on print that fixed height keeps the
+     scrollbar/clipping around, so it's released to grow with the content. */
+  .h-screen {
+    height: auto !important;
+  }
+
+  /* AppShell.css applies these utilities through @apply, so the rules above
+     never match them directly (the compiled class name is app-shell/
+     app-shell-main, not h-screen/overflow-y-auto) — the printed page still
+     carried the scrollable main panel's scrollbar and its reserved gutter
+     space as a visible stripe down the side. Reset the real selectors too. */
+  .app-shell {
+    height: auto !important;
+  }
+
+  .app-shell-main {
+    overflow: visible !important;
+    scrollbar-gutter: auto !important;
+  }
+
+  table {
+    font-size: 10px;
+  }
+
+  thead th {
+    position: static !important;
+  }
+
+  /* Browsers skip background colors on print by default to save ink —
+     the Form 90 title bar needs its black background to survive that. */
+  .print-color-exact {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+    color-adjust: exact !important;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}

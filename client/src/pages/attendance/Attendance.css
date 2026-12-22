@@ -1,0 +1,53 @@
+@reference "../../index.css";
+
+.attendance-actions-cell {
+  @apply flex gap-2;
+}
+
+.attendance-action-btn {
+  @apply rounded-md border border-slate-200 bg-white p-1.5 text-slate-500 hover:border-primary-300 hover:bg-primary-50 hover:text-primary-600;
+}
+
+.attendance-date-filter-row {
+  @apply mb-4 flex items-center gap-3;
+}
+
+.attendance-date-filter-label {
+  @apply text-sm font-medium text-slate-700;
+}
+
+.attendance-date-filter-input {
+  @apply w-48;
+}
+
+.attendance-header-actions {
+  @apply flex gap-2;
+}
+
+.attendance-scan-banner {
+  @apply mb-4 rounded-lg px-4 py-3 text-center text-sm font-semibold text-white;
+}
+
+.attendance-scan-banner-success {
+  @apply bg-emerald-600;
+}
+
+.attendance-scan-banner-warn {
+  @apply bg-amber-500;
+}
+
+.attendance-scan-banner-error {
+  @apply bg-red-600;
+}
+
+.attendance-scan-banner-offline {
+  @apply bg-amber-500;
+}
+
+.attendance-scan-wrap {
+  @apply mb-4 flex flex-col items-center gap-3 rounded-xl border border-slate-200 bg-white p-4 shadow-sm;
+}
+
+.attendance-scan-fallback-link {
+  @apply flex items-center gap-1 text-sm text-primary-600 hover:underline;
+}

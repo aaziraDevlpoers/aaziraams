@@ -1,0 +1,1 @@
+import{r as e}from"./errorMessage-DqITutab.js";function t(t){return e.get(`/gate-logs`,{params:t}).then(e=>e.data)}function n(t){return e.post(`/gate-logs`,t).then(e=>e.data)}export{t as n,n as t};

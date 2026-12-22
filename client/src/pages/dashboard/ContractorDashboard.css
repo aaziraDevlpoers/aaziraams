@@ -1,0 +1,17 @@
+@reference "../../index.css";
+
+.contractor-dashboard-cards-grid {
+  @apply mx-auto grid max-w-2xl grid-cols-1 gap-6 sm:grid-cols-2;
+}
+
+.contractor-dashboard-action-row {
+  @apply mt-6 flex justify-center;
+}
+
+.contractor-dashboard-action-button {
+  @apply w-full sm:w-auto;
+}
+
+.contractor-dashboard-feature-row {
+  @apply mt-6 grid grid-cols-1 gap-4 lg:grid-cols-3;
+}

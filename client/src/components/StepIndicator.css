@@ -1,0 +1,61 @@
+@reference "../index.css";
+
+.step-indicator {
+  /* Fixed per-step widths below don't shrink, so on a narrow phone 4+ steps add up to more
+     than the viewport — overflow-x-auto contains that scroll to the indicator itself instead
+     of it blowing out the whole page's width (the actual bug: the entire page was scrolling
+     horizontally, not just this row). */
+  @apply mb-6 flex items-start justify-center overflow-x-auto;
+}
+
+.step-indicator-item {
+  @apply flex items-start;
+}
+
+.step-indicator-step {
+  @apply flex w-16 flex-none flex-col items-center sm:w-[104px];
+}
+
+.step-indicator-circle {
+  @apply flex h-7 w-7 flex-none items-center justify-center rounded-full border-2 text-sm font-semibold shadow-sm transition-all duration-150 sm:h-9 sm:w-9;
+}
+
+.step-indicator-circle-current {
+  @apply border-primary-600 bg-primary-600 text-white shadow-primary-600/30;
+}
+
+.step-indicator-circle-completed {
+  @apply border-primary-600 bg-white text-primary-600 cursor-pointer hover:scale-110 hover:bg-primary-50;
+}
+
+.step-indicator-circle-pending {
+  @apply border-slate-300 bg-white text-slate-400 shadow-none;
+}
+
+.step-indicator-label {
+  @apply mt-2 max-w-16 text-center text-xs sm:max-w-[100px];
+}
+
+.step-indicator-label-current {
+  @apply font-semibold text-slate-900;
+}
+
+.step-indicator-label-completed {
+  @apply text-slate-600;
+}
+
+.step-indicator-label-pending {
+  @apply text-slate-400;
+}
+
+.step-indicator-connector {
+  @apply mx-1 mt-[13px] h-0.5 w-5 flex-none transition-colors duration-150 sm:mx-1.5 sm:mt-[17px] sm:w-16;
+}
+
+.step-indicator-connector-completed {
+  @apply bg-primary-600;
+}
+
+.step-indicator-connector-pending {
+  @apply bg-slate-200;
+}

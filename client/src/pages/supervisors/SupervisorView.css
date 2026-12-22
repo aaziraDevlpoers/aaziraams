@@ -1,0 +1,16 @@
+@reference "../../index.css";
+
+.supervisor-view-message {
+  @apply text-slate-500;
+}
+
+.supervisor-view-actions {
+  @apply flex flex-wrap justify-center gap-2 sm:justify-end;
+}
+
+@media (max-width: 480px) {
+  .supervisor-view-actions {
+    gap: 0.5rem;
+    margin-top: 1rem;
+  }
+}

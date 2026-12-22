@@ -1,0 +1,13 @@
+@reference "../../index.css";
+
+.contractor-view-message {
+  @apply text-slate-500;
+}
+
+.contractor-view-actions {
+  @apply flex flex-wrap justify-center gap-2 sm:justify-end;
+}
+
+.contractor-view-doc-link {
+  @apply flex items-center gap-1 text-sm text-primary-600 hover:underline;
+}

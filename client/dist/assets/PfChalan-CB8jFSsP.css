@@ -1,0 +1,2 @@
+/*! tailwindcss v4.3.3 | MIT License | https://tailwindcss.com */
+@layer properties{@supports (((-webkit-hyphens:none)) and (not (margin-trim:inline))) or ((-moz-orient:inline) and (not (color:rgb(from red r g b)))){*,:before,:after,::backdrop{--tw-font-weight:initial}}}.pf-chalan-pending{--tw-font-weight:var(--font-weight-medium,500);font-weight:var(--font-weight-medium,500);color:var(--color-amber-600,oklch(66.6% .179 58.318))}.pf-chalan-actions{gap:calc(var(--spacing,.25rem) * 2);display:flex}@property --tw-font-weight{syntax:"*";inherits:false}

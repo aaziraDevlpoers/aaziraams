@@ -1,0 +1,95 @@
+@reference "../index.css";
+
+.page-header-centered {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  gap: calc(var(--spacing, 0.25rem) * 2);
+  margin-bottom: calc(var(--spacing, 0.25rem) * 4);
+  overflow: hidden;
+  border-radius: var(--radius-xl, 0.75rem);
+  border-style: var(--tw-border-style);
+  border-width: 1px;
+  border-color: var(--color-slate-200, oklch(92.9% 0.013 255.508));
+  background-color: var(--color-primary-600, #5d0e41);
+  padding-inline: calc(var(--spacing, 0.25rem) * 6);
+  padding-block: calc(var(--spacing, 0.25rem) * 5);
+  text-align: center;
+  color: var(--color-white, #fff);
+  --tw-shadow: 0 1px 3px 0 var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 1px 2px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+  box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+}
+
+/* 1fr | title | 1fr: equal flanking columns keep the title centered on the page's full
+   width, not just the space left over after the action button — a plain flex row with
+   flex-1 on the title would center it only within that remainder, visibly off-center
+   whenever the action has any real width. */
+.page-header {
+      margin-bottom: calc(var(--spacing, 0.25rem) * 4);
+    overflow: hidden;
+    border-radius: var(--radius-xl, 0.75rem);
+    border-style: var(--tw-border-style);
+    border-width: 1px;
+    border-color: var(--color-slate-200, oklch(92.9% 0.013 255.508));
+    background-color: var(--color-primary-600, #5d0e41);
+    padding-inline: calc(var(--spacing, 0.25rem) * 6);
+    padding-block: calc(var(--spacing, 0.25rem) * 5);
+    text-align: center;
+    color: var(--color-white, #fff);
+    --tw-shadow: 0 1px 3px 0 var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 1px 2px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+}
+
+.page-header-titles {
+      text-align: center;
+    grid-column: 2;
+}
+
+.page-header-title {
+      font-size: 1.25rem;
+    line-height: 1.75rem;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    color: #fff;
+}
+
+.page-header-description {
+      margin-top: 0.25rem;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    color: #fff;
+}
+
+.page-header-action {
+      flex: none;
+    justify-self: center;
+    grid-column: 3;
+    justify-self: end;
+}
+
+
+
+@media (max-width: 480px) {
+  .page-header {
+    padding-inline: calc(var(--spacing, 0.25rem) * 3);
+    padding-block: calc(var(--spacing, 0.25rem) * 3);
+  }
+  
+  .page-header-title {
+    font-size: 1.125rem;
+    line-height: 1.5rem;
+  }
+  
+  .page-header-description {
+    font-size: 0.75rem;
+    line-height: 1rem;
+  }
+  
+  .page-header-action {
+    justify-self: stretch;
+    grid-column: 1 / -1;
+    margin-top: calc(var(--spacing, 0.25rem) * 2);
+  }
+}

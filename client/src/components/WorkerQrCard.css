@@ -1,0 +1,39 @@
+@reference "../index.css";
+
+.worker-qr-card-wrap {
+  @apply flex flex-col items-center gap-4;
+}
+
+/* Plain, no border/shadow — just the centered content. */
+.worker-qr-card {
+  @apply flex w-72 flex-col items-center gap-4 bg-white p-6 text-center;
+}
+
+.worker-qr-card-name {
+  @apply text-xl font-bold text-slate-900;
+}
+
+.worker-qr-card-id {
+  @apply text-sm text-slate-600;
+}
+
+.worker-qr-card-qr {
+  @apply h-auto w-full max-w-[220px];
+}
+
+/* Used for the Worker Master row print action: invisible on screen, shown only when printing. */
+.worker-qr-card-hidden-until-print {
+  @apply hidden;
+}
+
+@media print {
+  /* Centers the card on the physical page, whatever its size (A4, A5, Letter, ...),
+     regardless of which screen it was printed from. */
+  .worker-qr-card-wrap {
+    @apply fixed inset-0 z-50 m-0 flex! items-center justify-center bg-white;
+  }
+
+  .worker-qr-card-hidden-until-print {
+    @apply flex!;
+  }
+}

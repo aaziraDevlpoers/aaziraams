@@ -1,0 +1,1 @@
+function e(e){let t=new FormData;for(let[n,r]of Object.entries(e))r!=null&&r!==``&&(r instanceof File?t.append(n,r):r instanceof Date?t.append(n,r.toISOString()):t.append(n,String(r)));return t}export{e as t};

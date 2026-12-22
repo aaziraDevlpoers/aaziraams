@@ -1,0 +1,2 @@
+/*! tailwindcss v4.3.3 | MIT License | https://tailwindcss.com */
+.worker-view-message{color:var(--color-slate-500,oklch(55.4% .046 257.417))}.worker-view-actions{justify-content:center;gap:calc(var(--spacing,.25rem) * 2);flex-wrap:wrap;display:flex}@media (width>=40rem){.worker-view-actions{justify-content:flex-end}}

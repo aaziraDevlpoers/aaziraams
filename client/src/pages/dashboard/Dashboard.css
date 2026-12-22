@@ -1,0 +1,33 @@
+@reference "../../index.css";
+
+.dashboard-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.dashboard-quick-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.dashboard-quick-action-button {
+  @apply flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-700 shadow-sm hover:bg-slate-50;
+}
+
+.dashboard-quick-action-icon {
+  @apply text-primary-600;
+}
+
+.dashboard-feature-row {
+  @apply mt-6 grid grid-cols-1 gap-4 lg:grid-cols-3;
+}
+
+
+@media (max-width: 480px) {
+  .dashboard-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

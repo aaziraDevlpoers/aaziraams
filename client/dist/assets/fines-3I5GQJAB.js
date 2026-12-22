@@ -1,0 +1,1 @@
+import{r as e}from"./errorMessage-DqITutab.js";function t(t){return e.get(`/fines`,{params:t}).then(e=>e.data)}function n(t){return e.get(`/fines/${t}`).then(e=>e.data)}function r(t){return e.post(`/fines`,t).then(e=>e.data)}function i(t,n){return e.put(`/fines/${t}`,n).then(e=>e.data)}function a(t){return e.delete(`/fines/${t}`)}export{i as a,t as i,a as n,n as r,r as t};

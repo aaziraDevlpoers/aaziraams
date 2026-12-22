@@ -1,0 +1,2 @@
+function e(e){let t=e==null?``:String(e);return/[",\n]/.test(t)?`"${t.replace(/"/g,`""`)}"`:t}function t(t,n,r){let i=[n.map(e).join(`,`)];for(let t of r)i.push(t.map(e).join(`,`));let a=new Blob([i.join(`\r
+`)],{type:`text/csv;charset=utf-8;`}),o=URL.createObjectURL(a),s=document.createElement(`a`);s.href=o,s.download=t,document.body.appendChild(s),s.click(),document.body.removeChild(s),URL.revokeObjectURL(o)}export{t};

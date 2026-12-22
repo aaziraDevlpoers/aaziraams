@@ -1,0 +1,34 @@
+@reference "../index.css";
+
+.view-field {
+  @apply flex items-baseline gap-2 py-1 text-sm;
+}
+
+.view-field-label {
+  @apply w-40 flex-none font-medium text-slate-500;
+}
+
+.view-field-separator {
+  @apply flex-none text-slate-400;
+}
+
+.view-field-value {
+  @apply min-w-0 flex-1 break-words text-slate-800;
+}
+
+.view-section {
+  @apply flex flex-col rounded-xl border border-slate-200 bg-white p-5 shadow-sm;
+}
+
+/* Same treatment as .form-section-title so form and view headings match. */
+.view-section-title {
+  @apply mb-3 text-sm font-bold uppercase tracking-wider text-slate-900;
+}
+
+.view-section-grid {
+  @apply flex flex-col divide-y divide-slate-100;
+}
+
+.view-card {
+  @apply grid grid-cols-1 items-stretch gap-4 md:grid-cols-2;
+}
